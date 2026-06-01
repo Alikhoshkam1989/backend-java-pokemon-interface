@@ -2,7 +2,7 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.Scanner;
 
-public class Main {
+public classs Main {
     // Deze 4 constanten worden gebruikt om tekst met kleur te printen in de console.
     // Hier hoef je niks mee te doen
     public static final String ANSI_RESET = "\u001B[0m";
